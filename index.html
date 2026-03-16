@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta CNPJ</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Consulta CNPJ</h1>
+        
+        <form id="consultaForm">
+            <label for="consulta">Escolha a opção de consulta:</label>
+            <select id="consulta">
+                <option value="cnpj">CNPJ</option>
+                <option value="razaoSocial">Razão Social</option>
+                <option value="nomeFantasia">Nome Fantasia</option>
+                <option value="atividade">Atividade Principal</option>
+                <option value="capitalSocial">Capital Social</option>
+                <option value="endereco">Endereço</option>
+                <option value="telefone">Telefone</option>
+            </select>
+
+            <label for="valor">Informe o valor a ser consultado:</label>
+            <input type="text" id="valor" placeholder="Digite o CNPJ ou outro dado">
+
+            <button type="submit">Consultar</button>
+        </form>
+
+        <div id="resultado">
+            <h2>Resultado da Consulta:</h2>
+            <pre id="resultadoTexto"></pre>
+        </div>
+
+        <button id="gerarPdf" style="display: none;">Gerar PDF</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
